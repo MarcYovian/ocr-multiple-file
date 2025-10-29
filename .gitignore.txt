@@ -1,0 +1,64 @@
+# Python
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-file.txt
+
+# Unit test / coverage reports
+.tox/
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+htmlcov/
+.hypothesis/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy/
+typed_ast/
+mypy_helpers/
+
+# Virtual environment
+**venv/**
+*.virtualenv
+.venv/
+env/
+/venv/
+
+# Editor/IDE Files
+# JetBrains IDEs (e.g., PyCharm, IntelliJ IDEA)
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Miscellaneous
+# Logs and data files
+*.log
+data_untuk_label_studio
+
+# OS generated files
+.DS_Store
+Thumbs.db
